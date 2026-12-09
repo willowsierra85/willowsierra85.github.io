@@ -1,0 +1,877 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>九一探花一起看_九一探花一起看品牌官网_探花文化生活方式平台</title>
+<meta name="description" content="九一探花一起看是聚焦城市探花文化的品牌官网，分享探花人物故事、城市漫游路线、生活方式好物与线下雅集活动，一起看城市之美。">
+<meta name="keywords" content="九一探花一起看,探花文化,城市漫游,生活方式,雅集活动">
+<meta name="theme-color" content="#1f4e5f">
+<link rel="preconnect" href="https://images.unsplash.com">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "name": "九一探花一起看",
+  "url": "https://www.example.com/",
+  "description": "九一探花一起看是聚焦城市探花文化的品牌官网，分享探花人物故事、城市漫游路线、生活方式好物与线下雅集活动。",
+  "foundingDate": "2019",
+  "address": {
+    "@type": "PostalAddress",
+    "addressCountry": "CN",
+    "addressLocality": "杭州"
+  },
+  "sameAs": [
+    "https://www.example.com/weibo",
+    "https://www.example.com/wechat"
+  ]
+}
+</script>
+<style>
+:root{
+  --main:#1f4e5f;
+  --main-dark:#163a47;
+  --accent:#d98c4a;
+  --accent-soft:#f5e2cf;
+  --ink:#22313a;
+  --muted:#5c6f79;
+  --line:#d9e3e6;
+  --bg:#f4f8f8;
+  --card:#ffffff;
+  --radius:16px;
+  --shadow:0 10px 30px rgba(31,78,95,.10);
+  --font:"PingFang SC","Microsoft YaHei","Hiragino Sans GB",system-ui,sans-serif;
+}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{
+  font-family:var(--font);
+  color:var(--ink);
+  background:var(--bg);
+  line-height:1.75;
+  font-size:16px;
+  -webkit-font-smoothing:antialiased;
+}
+img{max-width:100%;height:auto;display:block}
+a{color:var(--main);text-decoration:none}
+a:hover,a:focus{color:var(--accent)}
+:focus-visible{outline:3px solid var(--accent);outline-offset:2px;border-radius:6px}
+.wrap{width:min(1180px,92vw);margin:0 auto}
+section{padding:4.5rem 0}
+h1,h2,h3{line-height:1.3;color:var(--main-dark)}
+h1{font-size:clamp(1.7rem,4vw,2.7rem)}
+h2{font-size:clamp(1.35rem,2.6vw,2rem);margin-bottom:.6rem}
+h3{font-size:clamp(1.05rem,1.8vw,1.25rem)}
+p{color:var(--ink)}
+.lead{color:var(--muted);max-width:62ch}
+.eyebrow{
+  display:inline-block;font-size:.8rem;letter-spacing:.2em;
+  color:var(--accent);font-weight:700;text-transform:uppercase;margin-bottom:.6rem;
+}
+.section-head{margin-bottom:2.2rem}
+.section-head p{margin-top:.5rem}
+
+/* 顶部导航 */
+header.site-header{
+  position:sticky;top:0;z-index:50;
+  background:rgba(244,248,248,.92);
+  backdrop-filter:blur(10px);
+  border-bottom:1px solid var(--line);
+}
+.nav{display:flex;align-items:center;justify-content:space-between;gap:1rem;padding:.75rem 0}
+.logo{
+  font-weight:800;font-size:1.15rem;letter-spacing:.04em;color:var(--main-dark);
+  display:flex;align-items:center;gap:.5rem;
+}
+.logo .dot{width:12px;height:12px;border-radius:50%;background:var(--accent);display:inline-block}
+.nav-links{display:none;gap:.2rem;list-style:none;align-items:center}
+.nav-links a{
+  display:inline-block;padding:.5rem .8rem;border-radius:10px;
+  font-size:.95rem;color:var(--ink);font-weight:500;
+}
+.nav-links a:hover,.nav-links a:focus{background:var(--accent-soft);color:var(--main-dark)}
+.nav-actions{display:flex;align-items:center;gap:.5rem}
+.btn{
+  display:inline-flex;align-items:center;justify-content:center;gap:.4rem;
+  padding:.6rem 1.15rem;border-radius:999px;font-size:.92rem;font-weight:600;
+  border:1px solid transparent;cursor:pointer;transition:transform .2s,box-shadow .2s,background .2s,color .2s;
+  background:var(--main);color:#fff;
+}
+.btn:hover,.btn:focus{background:var(--main-dark);color:#fff;transform:translateY(-2px);box-shadow:var(--shadow)}
+.btn.ghost{background:transparent;color:var(--main-dark);border-color:var(--line)}
+.btn.ghost:hover{background:var(--accent-soft);border-color:var(--accent-soft);color:var(--main-dark)}
+.menu-toggle{
+  display:inline-flex;flex-direction:column;justify-content:center;gap:5px;
+  width:44px;height:44px;border:1px solid var(--line);border-radius:12px;background:var(--card);cursor:pointer;
+}
+.menu-toggle span{display:block;height:2px;width:20px;margin:0 auto;background:var(--main-dark);transition:.25s}
+.menu-toggle[aria-expanded="true"] span:nth-child(1){transform:translateY(7px) rotate(45deg)}
+.menu-toggle[aria-expanded="true"] span:nth-child(2){opacity:0}
+.menu-toggle[aria-expanded="true"] span:nth-child(3){transform:translateY(-7px) rotate(-45deg)}
+.mobile-menu{display:none;border-top:1px solid var(--line);padding:.6rem 0 1rem}
+.mobile-menu.open{display:block}
+.mobile-menu ul{list-style:none;display:grid;gap:.2rem}
+.mobile-menu a{display:block;padding:.75rem .4rem;border-radius:10px;color:var(--ink);font-weight:500}
+.mobile-menu a:hover{background:var(--accent-soft)}
+
+/* 英雄区 */
+.hero{
+  position:relative;overflow:hidden;
+  background:linear-gradient(160deg,#1f4e5f 0%,#2b6c7d 55%,#357f8f 100%);
+  color:#eaf4f5;padding:5rem 0 4.5rem;
+}
+.hero::after{
+  content:"";position:absolute;right:-12%;bottom:-40%;width:60vw;height:60vw;max-width:620px;max-height:620px;
+  background:radial-gradient(circle,rgba(217,140,74,.35),transparent 65%);border-radius:50%;
+}
+.hero .wrap{position:relative;z-index:2;display:grid;gap:2.5rem;align-items:center}
+.hero h1{color:#fff}
+.hero .lead{color:#d5e8ec;margin-top:1rem;max-width:46ch}
+.hero-tags{display:flex;flex-wrap:wrap;gap:.5rem;margin-top:1.4rem}
+.hero-tags span{
+  background:rgba(255,255,255,.12);border:1px solid rgba(255,255,255,.25);
+  padding:.35rem .8rem;border-radius:999px;font-size:.83rem;
+}
+.hero-cta{display:flex;flex-wrap:wrap;gap:.7rem;margin-top:1.8rem}
+.hero-cta .btn{background:var(--accent);color:#1a2b32}
+.hero-cta .btn:hover{background:#e7a268;color:#1a2b32}
+.hero-cta .btn.ghost{background:transparent;color:#eaf4f5;border-color:rgba(255,255,255,.4)}
+.hero-cta .btn.ghost:hover{background:rgba(255,255,255,.12);color:#fff}
+.hero-media{
+  border-radius:24px;overflow:hidden;box-shadow:0 24px 60px rgba(0,0,0,.28);
+  border:6px solid rgba(255,255,255,.14);
+}
+.hero-media img{aspect-ratio:4/3;object-fit:cover;width:100%}
+.hero-stats{display:grid;grid-template-columns:repeat(3,1fr);gap:1rem;margin-top:2.2rem}
+.hero-stats div{background:rgba(255,255,255,.08);border:1px solid rgba(255,255,255,.16);border-radius:14px;padding:.9rem 1rem}
+.hero-stats strong{display:block;font-size:1.3rem;color:#fff}
+.hero-stats small{color:#cfe2e6;font-size:.8rem}
+
+/* 搜索与筛选 */
+.toolbar{
+  display:flex;flex-wrap:wrap;gap:.8rem;align-items:center;
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+  padding:1rem;box-shadow:var(--shadow);
+}
+.search-box{position:relative;flex:1 1 260px;display:flex;align-items:center;gap:.5rem}
+.search-box input{
+  width:100%;padding:.75rem 1rem .75rem 2.4rem;border-radius:999px;border:1px solid var(--line);
+  font-size:.95rem;font-family:inherit;background:var(--bg);color:var(--ink);
+}
+.search-box input:focus{border-color:var(--main);background:#fff}
+.search-box .icon{position:absolute;left:.95rem;color:var(--muted);font-size:1rem;pointer-events:none}
+.filters{display:flex;flex-wrap:wrap;gap:.45rem}
+.chip{
+  border:1px solid var(--line);background:var(--bg);color:var(--ink);border-radius:999px;
+  padding:.45rem .95rem;font-size:.85rem;cursor:pointer;font-family:inherit;transition:.2s;
+}
+.chip:hover{border-color:var(--main);color:var(--main)}
+.chip.active{background:var(--main);border-color:var(--main);color:#fff}
+.result-note{font-size:.85rem;color:var(--muted);margin-top:.8rem}
+.no-result{display:none;padding:1.2rem;color:var(--muted);font-size:.95rem}
+
+/* 卡片网格 */
+.grid{display:grid;gap:1.4rem}
+.card{
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+  overflow:hidden;display:flex;flex-direction:column;
+  transition:transform .25s,box-shadow .25s,border-color .25s;
+}
+.card:hover,.card:focus-within{transform:translateY(-6px);box-shadow:var(--shadow);border-color:#c3d5da}
+.card .thumb{aspect-ratio:16/10;overflow:hidden;background:#dfeaec}
+.card .thumb img{width:100%;height:100%;object-fit:cover;transition:transform .5s}
+.card:hover .thumb img{transform:scale(1.04)}
+.card-body{padding:1.15rem 1.25rem 1.35rem;display:flex;flex-direction:column;gap:.55rem;flex:1}
+.card-body h3 a{color:var(--main-dark)}
+.card-body h3 a:hover{color:var(--accent)}
+.card-body p{font-size:.92rem;color:var(--muted)}
+.meta{display:flex;flex-wrap:wrap;gap:.4rem .9rem;font-size:.8rem;color:var(--muted);margin-top:auto;padding-top:.6rem}
+.badge{
+  align-self:flex-start;font-size:.72rem;letter-spacing:.08em;font-weight:700;
+  background:var(--accent-soft);color:#8a4e17;padding:.18rem .6rem;border-radius:999px;
+}
+.card-actions{display:flex;gap:.5rem;align-items:center;margin-top:.4rem}
+.icon-btn{
+  display:inline-flex;align-items:center;gap:.32rem;border:1px solid var(--line);
+  background:#fff;color:var(--muted);border-radius:999px;padding:.34rem .8rem;
+  font-size:.8rem;cursor:pointer;font-family:inherit;transition:.2s;
+}
+.icon-btn:hover{border-color:var(--main);color:var(--main)}
+.icon-btn.liked{background:#fdece3;border-color:#f0c2a1;color:#b1551b}
+.icon-btn.saved{background:#e6f0f2;border-color:#a9c8ce;color:var(--main-dark)}
+
+/* 关于品牌 */
+.about-grid{display:grid;gap:2rem;align-items:center}
+.about-media{border-radius:var(--radius);overflow:hidden;box-shadow:var(--shadow)}
+.about-media img{aspect-ratio:5/4;object-fit:cover;width:100%}
+.about-list{list-style:none;display:grid;gap:.9rem;margin-top:1.4rem}
+.about-list li{display:flex;gap:.75rem;align-items:flex-start}
+.about-list .num{
+  flex:0 0 auto;width:30px;height:30px;border-radius:50%;background:var(--main);color:#fff;
+  display:grid;place-items:center;font-size:.82rem;font-weight:700;margin-top:.2rem;
+}
+.about-list strong{display:block;color:var(--main-dark)}
+.about-list span{font-size:.9rem;color:var(--muted)}
+
+/* 人物 / 故事 */
+.story{background:var(--card);border-top:1px solid var(--line);border-bottom:1px solid var(--line)}
+.story-grid{display:grid;gap:1.4rem;grid-template-columns:1fr}
+.person{
+  display:flex;gap:1rem;background:var(--bg);border:1px solid var(--line);
+  border-radius:var(--radius);padding:1.1rem;align-items:flex-start;
+  transition:border-color .2s,box-shadow .2s;
+}
+.person:hover{border-color:#c3d5da;box-shadow:var(--shadow)}
+.person img{width:76px;height:76px;border-radius:50%;object-fit:cover;flex:0 0 auto;border:3px solid #fff;box-shadow:0 4px 12px rgba(31,78,95,.15)}
+.person h3{font-size:1.02rem}
+.person p{font-size:.88rem;color:var(--muted);margin-top:.25rem}
+.person .role{font-size:.76rem;color:var(--accent);font-weight:700;letter-spacing:.06em}
+
+/* 路线 */
+.route-table{width:100%;border-collapse:collapse;background:var(--card);border:1px solid var(--line);border-radius:var(--radius);overflow:hidden;font-size:.92rem}
+.route-table th,.route-table td{padding:.85rem 1rem;text-align:left;border-bottom:1px solid var(--line);vertical-align:top}
+.route-table th{background:#eaf2f3;color:var(--main-dark);font-size:.85rem;letter-spacing:.05em}
+.route-table tr:last-child td{border-bottom:none}
+.route-table td:first-child{font-weight:700;color:var(--main);white-space:nowrap}
+.table-scroll{overflow-x:auto}
+
+/* 数字与评价 */
+.stats-band{background:linear-gradient(120deg,var(--main-dark),#2b6c7d);color:#e9f3f5}
+.stats-band .grid{grid-template-columns:repeat(2,1fr)}
+.stat{padding:1.2rem;border-radius:var(--radius);background:rgba(255,255,255,.07);border:1px solid rgba(255,255,255,.15)}
+.stat strong{display:block;font-size:clamp(1.5rem,3.4vw,2.1rem);color:#fff}
+.stat span{font-size:.85rem;color:#c9e0e5}
+
+/* FAQ */
+.faq-list{display:grid;gap:.8rem;max-width:900px}
+.faq-item{background:var(--card);border:1px solid var(--line);border-radius:14px;overflow:hidden}
+.faq-q{
+  width:100%;display:flex;justify-content:space-between;align-items:center;gap:1rem;
+  padding:1.05rem 1.25rem;background:none;border:none;cursor:pointer;
+  font-family:inherit;font-size:1rem;font-weight:600;color:var(--main-dark);text-align:left;
+}
+.faq-q:hover{background:#f2f8f8}
+.faq-q .plus{flex:0 0 auto;font-size:1.2rem;color:var(--accent);transition:transform .25s}
+.faq-item[open] .plus{transform:rotate(45deg)}
+.faq-a{padding:0 1.25rem 1.15rem;color:var(--muted);font-size:.93rem}
+
+/* 订阅 & 页脚 */
+.subscribe{
+  background:var(--card);border:1px solid var(--line);border-radius:20px;
+  padding:2rem;display:grid;gap:1.2rem;align-items:center;box-shadow:var(--shadow);
+}
+.subscribe form{display:flex;flex-wrap:wrap;gap:.6rem}
+.subscribe input{
+  flex:1 1 220px;padding:.8rem 1rem;border-radius:999px;border:1px solid var(--line);
+  font-family:inherit;font-size:.95rem;background:var(--bg);
+}
+.foot-note{font-size:.85rem;color:var(--muted)}
+.foot-note.ok{color:#1c7a55;font-weight:600}
+
+footer.site-footer{background:#132c35;color:#bcd4da;padding:3.2rem 0 2rem;margin-top:2rem}
+footer.site-footer h3{color:#fff;font-size:1rem;margin-bottom:.8rem}
+footer .cols{display:grid;gap:2rem;grid-template-columns:1fr}
+footer ul{list-style:none;display:grid;gap:.45rem}
+footer a{color:#bcd4da;font-size:.9rem}
+footer a:hover{color:var(--accent-soft)}
+footer .brandline{display:flex;align-items:center;gap:.5rem;color:#fff;font-weight:700;font-size:1.1rem;margin-bottom:.6rem}
+footer .dot{width:10px;height:10px;border-radius:50%;background:var(--accent)}
+.copyright{border-top:1px solid rgba(255,255,255,.14);margin-top:2rem;padding-top:1.2rem;display:flex;flex-wrap:wrap;gap:.6rem;justify-content:space-between;font-size:.82rem;color:#8fa9b0}
+
+/* Toast & 弹窗 */
+.toast{
+  position:fixed;left:50%;bottom:28px;transform:translate(-50%,20px);
+  background:var(--main-dark);color:#fff;padding:.75rem 1.2rem;border-radius:999px;
+  font-size:.88rem;box-shadow:0 12px 30px rgba(0,0,0,.25);opacity:0;pointer-events:none;
+  transition:opacity .3s,transform .3s;z-index:99;
+}
+.toast.show{opacity:1;transform:translate(-50%,0)}
+.modal-backdrop{
+  position:fixed;inset:0;background:rgba(16,32,38,.55);display:none;place-items:center;z-index:100;padding:1rem;
+}
+.modal-backdrop.show{display:grid}
+.modal{
+  background:#fff;border-radius:18px;padding:1.6rem;max-width:520px;width:100%;
+  box-shadow:0 30px 70px rgba(0,0,0,.3);
+}
+.modal h3{margin-bottom:.6rem}
+.modal p{color:var(--muted);font-size:.92rem;margin-bottom:1.1rem}
+.modal-actions{display:flex;gap:.6rem;justify-content:flex-end;flex-wrap:wrap}
+.backtop{
+  position:fixed;right:18px;bottom:18px;width:48px;height:48px;border-radius:50%;
+  border:none;background:var(--main);color:#fff;font-size:1.2rem;cursor:pointer;
+  box-shadow:var(--shadow);opacity:0;pointer-events:none;transition:.25s;z-index:60;
+}
+.backtop.show{opacity:1;pointer-events:auto}
+.backtop:hover{background:var(--main-dark)}
+
+/* 响应式 */
+@media (min-width:640px){
+  .grid.cols-2{grid-template-columns:repeat(2,1fr)}
+  .hero-stats{grid-template-columns:repeat(3,1fr)}
+  .stats-band .grid{grid-template-columns:repeat(4,1fr)}
+  footer .cols{grid-template-columns:repeat(2,1fr)}
+}
+@media (min-width:900px){
+  .nav-links{display:flex}
+  .menu-toggle{display:none}
+  .hero .wrap{grid-template-columns:1.05fr .95fr}
+  .grid.cols-3{grid-template-columns:repeat(3,1fr)}
+  .about-grid{grid-template-columns:1fr 1fr}
+  .story-grid{grid-template-columns:repeat(2,1fr)}
+  .subscribe{grid-template-columns:1.3fr 1fr}
+  footer .cols{grid-template-columns:1.4fr 1fr 1fr 1fr}
+}
+@media (min-width:1024px){
+  section{padding:5.5rem 0}
+  .hero{padding:6.5rem 0 5.5rem}
+}
+@media (prefers-reduced-motion:reduce){
+  *{animation:none!important;transition:none!important;scroll-behavior:auto!important}
+}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+
+<header class="site-header">
+  <div class="wrap">
+    <nav class="nav" aria-label="主导航">
+      <a class="logo" href="#top"><span class="dot" aria-hidden="true"></span>九一探花一起看</a>
+      <ul class="nav-links">
+        <li><a href="#explore">探花精选</a></li>
+        <li><a href="#about">品牌故事</a></li>
+        <li><a href="#people">探花人物</a></li>
+        <li><a href="#routes">城市路线</a></li>
+        <li><a href="#faq">常见问题</a></li>
+      </ul>
+      <div class="nav-actions">
+        <a class="btn ghost" href="#subscribe">订阅动态</a>
+        <button class="menu-toggle" id="menuToggle" aria-expanded="false" aria-controls="mobileMenu" aria-label="展开菜单">
+          <span></span><span></span><span></span>
+        </button>
+      </div>
+    </nav>
+    <div class="mobile-menu" id="mobileMenu">
+      <ul>
+        <li><a href="#explore">探花精选</a></li>
+        <li><a href="#about">品牌故事</a></li>
+        <li><a href="#people">探花人物</a></li>
+        <li><a href="#routes">城市路线</a></li>
+        <li><a href="#faq">常见问题</a></li>
+        <li><a href="#subscribe">订阅动态</a></li>
+      </ul>
+    </div>
+  </div>
+</header>
+
+<main id="top">
+
+  <section class="hero" aria-labelledby="hero-title">
+    <div class="wrap">
+      <div>
+        <span class="eyebrow">九一探花 · 一起看城市</span>
+        <h1 id="hero-title">九一探花一起看：把城市走成一册可读的风物志</h1>
+        <p class="lead">九一探花一起看以“探花”为方法，用脚步丈量街巷，用镜头记录人物，用文字整理路线。我们相信，一座城市最动人的部分，藏在清晨的市集、午后的旧书店与傍晚的天台之间。</p>
+        <div class="hero-tags" aria-label="品牌关键词">
+          <span>城市漫游</span>
+          <span>探花人物</span>
+          <span>生活方式</span>
+          <span>线下雅集</span>
+        </div>
+        <div class="hero-cta">
+          <a class="btn" href="#explore">查看本期精选</a>
+          <a class="btn ghost" href="#routes">浏览路线图</a>
+        </div>
+        <div class="hero-stats">
+          <div><strong>91</strong><small>条城市漫游线</small></div>
+          <div><strong>126</strong><small>位探花讲述者</small></div>
+          <div><strong>7</strong><small>座常驻城市</small></div>
+        </div>
+      </div>
+      <div class="hero-media">
+        <img src="https://images.unsplash.com/photo-1477959858617-67f85cf4f1df?auto=format&fit=crop&w=1200&q=80" alt="九一探花一起看城市探花路线中的老街巷与晨光" width="1200" height="900">
+      </div>
+    </div>
+  </section>
+
+  <section id="explore" aria-labelledby="explore-title">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="eyebrow">This Season</span>
+        <h2 id="explore-title">探花精选：本期一起看的内容</h2>
+        <p class="lead">从街角小店到城市天台，从手作工坊到夜间市集，九一探花一起看按主题整理每一期值得停留的现场。输入关键词或选择标签，快速找到你想看的条目。</p>
+      </div>
+
+      <div class="toolbar" role="search">
+        <div class="search-box">
+          <span class="icon" aria-hidden="true">⌕</span>
+          <label for="searchInput" class="visually-hidden" style="position:absolute;left:-9999px">搜索探花内容</label>
+          <input id="searchInput" type="search" placeholder="搜索：路线、人物、好物、雅集……" autocomplete="off">
+        </div>
+        <div class="filters" role="group" aria-label="标签筛选">
+          <button class="chip active" data-filter="all">全部</button>
+          <button class="chip" data-filter="路线">路线</button>
+          <button class="chip" data-filter="人物">人物</button>
+          <button class="chip" data-filter="好物">好物</button>
+          <button class="chip" data-filter="雅集">雅集</button>
+        </div>
+      </div>
+      <p class="result-note" id="resultNote" role="status" aria-live="polite">共 6 条内容</p>
+
+      <div class="grid cols-3" id="cardGrid" style="margin-top:1.6rem">
+        <article class="card" data-tags="路线 城市漫游" data-title="晨光里的河坊巷弄">
+          <div class="thumb"><img src="https://images.unsplash.com/photo-1524661135-423995f22d0b?auto=format&fit=crop&w=800&q=80" alt="九一探花一起看晨光河坊巷弄路线实景" width="800" height="500" loading="lazy"></div>
+          <div class="card-body">
+            <span class="badge">路线</span>
+            <h3><a href="#routes">晨光里的河坊巷弄</a></h3>
+            <p>七点半的石板路尚未被游客填满，沿河的四条支巷串起早市、茶摊与旧木器铺，适合一次安静的清晨探花。</p>
+            <div class="meta"><span>约 2.4 公里</span><span>步行 70 分钟</span></div>
+            <div class="card-actions">
+              <button class="icon-btn like-btn" aria-pressed="false">♡ <span class="like-count">128</span></button>
+              <button class="icon-btn save-btn" aria-pressed="false">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-tags="人物 讲述者" data-title="做竹编的周师傅">
+          <div class="thumb"><img src="https://images.unsplash.com/photo-1528360983277-13d401cdc186?auto=format&fit=crop&w=800&q=80" alt="九一探花一起看探花人物竹编手艺人周师傅工作场景" width="800" height="500" loading="lazy"></div>
+          <div class="card-body">
+            <span class="badge">人物</span>
+            <h3><a href="#people">做竹编的周师傅</a></h3>
+            <p>在巷子尽头的小院里，周师傅用三十七年时间与竹丝打交道。他说，手艺人真正打磨的不是器物，是性子。</p>
+            <div class="meta"><span>人物访谈</span><span>阅读 6 分钟</span></div>
+            <div class="card-actions">
+              <button class="icon-btn like-btn" aria-pressed="false">♡ <span class="like-count">96</span></button>
+              <button class="icon-btn save-btn" aria-pressed="false">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-tags="好物 生活方式" data-title="一只适合慢走的帆布包">
+          <div class="thumb"><img src="https://images.unsplash.com/photo-1553062407-98eeb64c6a62?auto=format&fit=crop&w=800&q=80" alt="九一探花一起看生活方式好物帆布包实拍" width="800" height="500" loading="lazy"></div>
+          <div class="card-body">
+            <span class="badge">好物</span>
+            <h3><a href="#explore">一只适合慢走的帆布包</a></h3>
+            <p>探花途中需要一只不喧宾夺主的包：能装下相机、笔记本与水杯，肩带宽度刚好分担一路的疲惫。</p>
+            <div class="meta"><span>精选好物</span><span>编辑推荐</span></div>
+            <div class="card-actions">
+              <button class="icon-btn like-btn" aria-pressed="false">♡ <span class="like-count">74</span></button>
+              <button class="icon-btn save-btn" aria-pressed="false">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-tags="雅集 活动" data-title="秋夜天台读书会">
+          <div class="thumb"><img src="https://images.unsplash.com/photo-1517457373958-b7bdd4587205?auto=format&fit=crop&w=800&q=80" alt="九一探花一起看秋夜天台读书会雅集现场" width="800" height="500" loading="lazy"></div>
+          <div class="card-body">
+            <span class="badge">雅集</span>
+            <h3><a href="#routes">秋夜天台读书会</a></h3>
+            <p>二十把折叠椅、一壶热茶、一本共读的小书。九一探花一起看的雅集不设讲台，只留一段可以慢慢说话的时间。</p>
+            <div class="meta"><span>每月一期</span><span>限额 20 人</span></div>
+            <div class="card-actions">
+              <button class="icon-btn like-btn" aria-pressed="false">♡ <span class="like-count">152</span></button>
+              <button class="icon-btn save-btn" aria-pressed="false">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-tags="路线 夜间" data-title="夜市尽头的手冲摊">
+          <div class="thumb"><img src="https://images.unsplash.com/photo-1514933651103-005eec06c04b?auto=format&fit=crop&w=800&q=80" alt="九一探花一起看夜市手冲咖啡摊夜间路线" width="800" height="500" loading="lazy"></div>
+          <div class="card-body">
+            <span class="badge">路线</span>
+            <h3><a href="#routes">夜市尽头的手冲摊</a></h3>
+            <p>从夜市主街拐进去两百米，灯光忽然安静下来。一辆改装三轮车、两台磨豆机，构成整条街最温柔的收尾。</p>
+            <div class="meta"><span>约 1.8 公里</span><span>夜间 90 分钟</span></div>
+            <div class="card-actions">
+              <button class="icon-btn like-btn" aria-pressed="false">♡ <span class="like-count">110</span></button>
+              <button class="icon-btn save-btn" aria-pressed="false">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-tags="人物 摄影" data-title="用胶片记录街角的阿岚">
+          <div class="thumb"><img src="https://images.unsplash.com/photo-1516035069371-29a1b244cc32?auto=format&fit=crop&w=800&q=80" alt="九一探花一起看胶片摄影师阿岚拍摄街角" width="800" height="500" loading="lazy"></div>
+          <div class="card-body">
+            <span class="badge">人物</span>
+            <h3><a href="#people">用胶片记录街角的阿岚</a></h3>
+            <p>她坚持每卷只拍三十六张，把犹豫也当成构图的一部分。九一探花一起看与她聊了聊慢下来的摄影方式。</p>
+            <div class="meta"><span>人物访谈</span><span>阅读 5 分钟</span></div>
+            <div class="card-actions">
+              <button class="icon-btn like-btn" aria-pressed="false">♡ <span class="like-count">88</span></button>
+              <button class="icon-btn save-btn" aria-pressed="false">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+      </div>
+      <p class="no-result" id="noResult">没有找到匹配的内容，换个关键词或标签试试。</p>
+    </div>
+  </section>
+
+  <section id="about" style="background:var(--card);border-top:1px solid var(--line);border-bottom:1px solid var(--line)">
+    <div class="wrap">
+      <div class="about-grid">
+        <div class="about-media">
+          <img src="https://images.unsplash.com/photo-1449824913935-59a10b8d2000?auto=format&fit=crop&w=1000&q=80" alt="九一探花一起看团队在城市街头探路的工作场景" width="1000" height="800" loading="lazy">
+        </div>
+        <div>
+          <span class="eyebrow">Our Story</span>
+          <h2>品牌故事：从一次走错路的傍晚开始</h2>
+          <p class="lead">2019 年秋天，九一探花一起看的三位发起人在一座陌生城市里走错了路，却因此遇见一间只卖旧唱片的铺子。那晚他们决定，把“误入”变成一种有准备的漫游方式。</p>
+          <p style="margin-top:1rem;color:var(--muted)">今天，九一探花一起看已形成以城市漫游为核心的内容体系：路线、人物、好物与雅集四条线索彼此交织，让每一次出发都有可回看、可分享、可复用的路径。我们不追逐最热门的打卡点，而是更在意一条街的呼吸节奏。</p>
+          <ul class="about-list">
+            <li><span class="num">01</span><div><strong>真实行走</strong><span>所有路线由编辑实地走完全程，记录时间、坡度与休息点。</span></div></li>
+            <li><span class="num">02</span><div><strong>人物优先</strong><span>先认识人，再认识地方。探花人物是所有内容的起点。</span></div></li>
+            <li><span class="num">03</span><div><strong>一起看</strong><span>每月组织线下雅集，把线上的路线变成一次真实的相遇。</span></div></li>
+          </ul>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="people" class="story" aria-labelledby="people-title">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="eyebrow">People</span>
+        <h2 id="people-title">探花人物：与城市相处的手艺人与讲述者</h2>
+        <p class="lead">九一探花一起看持续拜访那些把日子过成方法的人。他们的故事让路线有了温度，也让“探花”不只是浏览，而是一种学习。</p>
+      </div>
+      <div class="story-grid">
+        <div class="person">
+          <img src="https://images.unsplash.com/photo-1544005313-94ddf0286df2?auto=format&fit=crop&w=200&q=80" alt="九一探花一起看探花人物竹编手艺人周师傅肖像" width="200" height="200" loading="lazy">
+          <div>
+            <span class="role">竹编手艺人</span>
+            <h3>周师傅：把竹丝劈到透光</h3>
+            <p>三十七年里，他的手指记住了竹子的每一道纹理。访谈中他说得最多的一句是“不急”。这三个字后来被我们写进了路线的第一条说明。</p>
+          </div>
+        </div>
+        <div class="person">
+          <img src="https://images.unsplash.com/photo-1500648767791-00dcc994a43e?auto=format&fit=crop&w=200&q=80" alt="九一探花一起看探花人物旧书店主理人陈先生肖像" width="200" height="200" loading="lazy">
+          <div>
+            <span class="role">旧书店主理人</span>
+            <h3>陈先生：书店是街道的客厅</h3>
+            <p>他把店门口的两张旧藤椅留给路人，谁都可以坐下来读一会儿。九一探花一起看对谈中提到：留得住人的不是书，是被允许停留的感觉。</p>
+          </div>
+        </div>
+        <div class="person">
+          <img src="https://images.unsplash.com/photo-1534528741775-53994a69daeb?auto=format&fit=crop&w=200&q=80" alt="九一探花一起看探花人物胶片摄影师阿岚肖像" width="200" height="200" loading="lazy">
+          <div>
+            <span class="role">胶片摄影师</span>
+            <h3>阿岚：一卷三十六次的犹豫</h3>
+            <p>她用胶片拍摄街角，也在暗房里等一张照片慢慢显现。阿岚认为，慢不是效率的反面，而是观察的前提。</p>
+          </div>
+        </div>
+        <div class="person">
+          <img src="https://images.unsplash.com/photo-1517841905240-472988babdf9?auto=format&fit=crop&w=200&q=80" alt="九一探花一起看探花人物社区烘焙师小满肖像" width="200" height="200" loading="lazy">
+          <div>
+            <span class="role">社区烘焙师</span>
+            <h3>小满：清晨四点的酵母时间</h3>
+            <p>她的小面包房只在上午营业，卖完就关门。九一探花一起看记录了她的一天：四点起床，七点出炉，九点与熟客说早安。</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="routes" aria-labelledby="routes-title">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="eyebrow">Routes</span>
+        <h2 id="routes-title">城市路线：四条可直接出发的探花路径</h2>
+        <p class="lead">每条路线标注了建议时段、用时与关键停留点。九一探花一起看建议按自己的呼吸调整节奏，走不完也没关系，下次再来。</p>
+      </div>
+      <div class="table-scroll">
+        <table class="route-table">
+          <caption style="position:absolute;left:-9999px">九一探花一起看城市探花路线表</caption>
+          <thead>
+            <tr><th scope="col">路线</th><th scope="col">建议时段</th><th scope="col">用时</th><th scope="col">关键停留点</th></tr>
+          </thead>
+          <tbody>
+            <tr><td>晨光巷弄线</td><td>07:00–08:30</td><td>约 70 分钟</td><td>早市豆浆摊、沿河茶座、旧木器铺</td></tr>
+            <tr><td>旧书与咖啡线</td><td>14:00–16:30</td><td>约 2 小时</td><td>二手书店、巷内手冲吧、社区小广场</td></tr>
+            <tr><td>夜市收尾线</td><td>20:30–22:00</td><td>约 90 分钟</td><td>夜市主街、转角糖水铺、三轮车手冲摊</td></tr>
+            <tr><td>天台阅读线</td><td>19:00–21:00</td><td>约 2 小时</td><td>老楼楼梯间、天台花园、共读角落</td></tr>
+          </tbody>
+        </table>
+      </div>
+      <p class="foot-note" style="margin-top:1rem">提示：夜间路线请结伴出行，并留意最后一班公共交通时间。九一探花一起看会在每次雅集前发送当日路线提醒。</p>
+    </div>
+  </section>
+
+  <section class="stats-band" aria-labelledby="stats-title">
+    <div class="wrap">
+      <div class="section-head" style="margin-bottom:1.6rem">
+        <span class="eyebrow" style="color:#f0c2a1">By Numbers</span>
+        <h2 id="stats-title" style="color:#fff">一起看，正在发生的数字</h2>
+      </div>
+      <div class="grid">
+        <div class="stat"><strong>38,600+</strong><span>累计参与路线人次</span></div>
+        <div class="stat"><strong>91</strong><span>已发布城市漫游线</span></div>
+        <div class="stat"><strong>126</strong><span>受访探花讲述者</span></div>
+        <div class="stat"><strong>42</strong><span>年度线下雅集场次</span></div>
+      </div>
+      <p style="margin-top:1.6rem;color:#c9e0e5;max-width:62ch">数据来自九一探花一起看内部活动记录，统计截至 2026 年 12 月。我们会继续把每一次出发整理成可被复用的路线，让更多人少走弯路，多看风景。</p>
+    </div>
+  </section>
+
+  <section id="faq" aria-labelledby="faq-title">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="eyebrow">FAQ</span>
+        <h2 id="faq-title">常见问题</h2>
+        <p class="lead">关于九一探花一起看的路线、雅集与内容合作，这里整理了最常被问到的几个问题。</p>
+      </div>
+      <div class="faq-list">
+        <details class="faq-item" open>
+          <summary class="faq-q">九一探花一起看的路线需要报名吗？<span class="plus" aria-hidden="true">+</span></summary>
+          <div class="faq-a">日常路线为自助漫游，无需报名，按页面说明的时段前往即可。天台读书会、手作体验等线下雅集需提前报名，名额有限，通常提前一周开放。</div>
+        </details>
+        <details class="faq-item">
+          <summary class="faq-q">路线适合初次到访这座城市的人吗？<span class="plus" aria-hidden="true">+</span></summary>
+          <div class="faq-a">适合。九一探花一起看的所有路线都标注了起点、关键停留点与结束位置，全程可步行完成，并附有中途休息点建议，初次到访也能从容走完。</div>
+        </details>
+        <details class="faq-item">
+          <summary class="faq-q">探花人物是如何选出来的？<span class="plus" aria-hidden="true">+</span></summary>
+          <div class="faq-a">我们优先关注长期在社区里做事的人：手艺人、店主、摄影者、社区组织者。选择标准不是名气，而是他们与街道之间稳定而具体的关系。</div>
+        </details>
+        <details class="faq-item">
+          <summary class="faq-q">可以投稿自己的城市路线吗？<span class="plus" aria-hidden="true">+</span></summary>
+          <div class="faq-a">欢迎。请通过页脚的联系方式提交路线说明与实拍图片，编辑团队会在十个工作日内回复，并协助你补充用时、坡度与停留点信息。</div>
+        </details>
+        <details class="faq-item">
+          <summary class="faq-q">内容是否允许转载？<span class="plus" aria-hidden="true">+</span></summary>
+          <div class="faq-a">个人分享可注明来源转载；商业用途请先联系授权。九一探花一起看保留对路线文字、图片与访谈内容的整理权与署名权。</div>
+        </details>
+      </div>
+    </div>
+  </section>
+
+  <section id="subscribe" aria-labelledby="sub-title">
+    <div class="wrap">
+      <div class="subscribe">
+        <div>
+          <span class="eyebrow">Newsletter</span>
+          <h2 id="sub-title" style="font-size:1.5rem">订阅九一探花一起看的每周动态</h2>
+          <p style="color:var(--muted);font-size:.93rem;margin-top:.4rem">每周一封，包含新路线、人物访谈与雅集预告。我们不发广告，也不频繁打扰。</p>
+        </div>
+        <form id="subForm" novalidate>
+          <label for="emailInput" style="position:absolute;left:-9999px">邮箱地址</label>
+          <input id="emailInput" type="email" placeholder="请输入你的邮箱地址" required>
+          <button class="btn" type="submit">订阅</button>
+          <p class="foot-note" id="subNote" role="status" aria-live="polite" style="flex-basis:100%">我们尊重隐私，随时可退订。</p>
+        </form>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer class="site-footer">
+  <div class="wrap">
+    <div class="cols">
+      <div>
+        <div class="brandline"><span class="dot" aria-hidden="true"></span>九一探花一起看</div>
+        <p style="font-size:.9rem;max-width:34ch">以探花为方法，记录城市里值得停留的人、路线与生活方式。一起看，才看得更远。</p>
+      </div>
+      <div>
+        <h3>内容</h3>
+        <ul>
+          <li><a href="#explore">探花精选</a></li>
+          <li><a href="#people">探花人物</a></li>
+          <li><a href="#routes">城市路线</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>关于</h3>
+        <ul>
+          <li><a href="#about">品牌故事</a></li>
+          <li><a href="#faq">常见问题</a></li>
+          <li><a href="#subscribe">订阅动态</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>联系</h3>
+        <ul>
+          <li><a href="#subscribe">投稿与合作</a></li>
+          <li><a href="#top">返回顶部</a></li>
+          <li><a href="#explore">内容索引</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="copyright">
+      <span>© 2026 九一探花一起看 · 品牌官网</span>
+      <span>城市漫游 · 人物访谈 · 生活方式</span>
+    </div>
+  </div>
+</footer>
+
+<button class="backtop" id="backTop" aria-label="回到顶部">↑</button>
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<div class="modal-backdrop" id="modal" role="dialog" aria-modal="true" aria-labelledby="modalTitle">
+  <div class="modal">
+    <h3 id="modalTitle">分享九一探花一起看</h3>
+    <p id="modalText">复制页面链接，邀请朋友一起看本期城市探花路线。</p>
+    <div class="modal-actions">
+      <button class="btn ghost" id="modalClose" type="button">关闭</button>
+      <button class="btn" id="modalCopy" type="button">复制链接</button>
+    </div>
+  </div>
+</div>
+
+<script>
+(function(){
+  "use strict";
+
+  /* 移动端导航折叠 */
+  var menuToggle = document.getElementById('menuToggle');
+  var mobileMenu = document.getElementById('mobileMenu');
+  menuToggle.addEventListener('click', function(){
+    var open = mobileMenu.classList.toggle('open');
+    menuToggle.setAttribute('aria-expanded', open ? 'true' : 'false');
+  });
+  mobileMenu.addEventListener('click', function(e){
+    if(e.target.tagName === 'A'){
+      mobileMenu.classList.remove('open');
+      menuToggle.setAttribute('aria-expanded','false');
+    }
+  });
+
+  /* 搜索 + 标签筛选 */
+  var searchInput = document.getElementById('searchInput');
+  var chips = Array.prototype.slice.call(document.querySelectorAll('.chip'));
+  var cards = Array.prototype.slice.call(document.querySelectorAll('#cardGrid .card'));
+  var resultNote = document.getElementById('resultNote');
+  var noResult = document.getElementById('noResult');
+  var activeFilter = 'all';
+
+  function applyFilter(){
+    var q = searchInput.value.trim().toLowerCase();
+    var visible = 0;
+    cards.forEach(function(card){
+      var tags = card.getAttribute('data-tags') || '';
+      var title = (card.getAttribute('data-title') || '').toLowerCase();
+      var text = card.textContent.toLowerCase();
+      var matchTag = (activeFilter === 'all') || tags.indexOf(activeFilter) !== -1;
+      var matchText = q === '' || title.indexOf(q) !== -1 || text.indexOf(q) !== -1 || tags.toLowerCase().indexOf(q) !== -1;
+      var show = matchTag && matchText;
+      card.style.display = show ? '' : 'none';
+      if(show) visible++;
+    });
+    noResult.style.display = visible === 0 ? 'block' : 'none';
+    resultNote.textContent = '共 ' + visible + ' 条内容' + (q ? '，关键词“' + searchInput.value.trim() + '”' : '');
+  }
+
+  searchInput.addEventListener('input', applyFilter);
+  chips.forEach(function(chip){
+    chip.addEventListener('click', function(){
+      chips.forEach(function(c){ c.classList.remove('active'); });
+      chip.classList.add('active');
+      activeFilter = chip.getAttribute('data-filter');
+      applyFilter();
+    });
+  });
+
+  /* 点赞与收藏状态 */
+  document.querySelectorAll('.like-btn').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var countEl = btn.querySelector('.like-count');
+      var n = parseInt(countEl.textContent, 10) || 0;
+      var liked = btn.classList.toggle('liked');
+      btn.setAttribute('aria-pressed', liked ? 'true' : 'false');
+      countEl.textContent = liked ? n + 1 : Math.max(0, n - 1);
+    });
+  });
+  document.querySelectorAll('.save-btn').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var saved = btn.classList.toggle('saved');
+      btn.setAttribute('aria-pressed', saved ? 'true' : 'false');
+      btn.innerHTML = saved ? '★ 已收藏' : '☆ 收藏';
+      showToast(saved ? '已收藏，可在下次访问查看' : '已取消收藏');
+    });
+  });
+
+  /* Toast */
+  var toast = document.getElementById('toast');
+  var toastTimer = null;
+  function showToast(msg){
+    toast.textContent = msg;
+    toast.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(function(){ toast.classList.remove('show'); }, 2200);
+  }
+
+  /* 分享弹窗 + 复制 */
+  var modal = document.getElementById('modal');
+  var modalClose = document.getElementById('modalClose');
+  var modalCopy = document.getElementById('modalCopy');
+  function openModal(text){
+    document.getElementById('modalText').textContent = text;
+    modal.classList.add('show');
+    modalClose.focus();
+  }
+  function closeModal(){
+    modal.classList.remove('show');
+  }
+  modalClose.addEventListener('click', closeModal);
+  modal.addEventListener('click', function(e){ if(e.target === modal) closeModal(); });
+  document.addEventListener('keydown', function(e){ if(e.key === 'Escape') closeModal(); });
+  modalCopy.addEventListener('click', function(){
+    var url = window.location.href;
+    function done(){
+      closeModal();
+      showToast('链接已复制，快邀请朋友一起看');
+    }
+    if(navigator.clipboard && navigator.clipboard.writeText){
+      navigator.clipboard.writeText(url).then(done).catch(function(){ done(); });
+    } else {
+      var ta = document.createElement('textarea');
+      ta.value = url;
+      document.body.appendChild(ta);
+      ta.select();
+      try{ document.execCommand('copy'); }catch(err){}
+      document.body.removeChild(ta);
+      done();
+    }
+  });
+
+  /* 订阅表单前端反馈 */
+  var subForm = document.getElementById('subForm');
+  var emailInput = document.getElementById('emailInput');
+  var subNote = document.getElementById('subNote');
+  subForm.addEventListener('submit', function(e){
+    e.preventDefault();
+    var v = emailInput.value.trim();
+    var valid = /^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(v);
+    if(!valid){
+      subNote.textContent = '请输入正确的邮箱地址，例如 name@example.com';
+      subNote.classList.remove('ok');
+      emailInput.focus();
+      return;
+    }
+    subNote.textContent = '订阅成功，下一封动态将发送至 ' + v;
+    subNote.classList.add('ok');
+    emailInput.value = '';
+    showToast('订阅成功，感谢一起看');
+  });
+
+  /* 回到顶部 */
+  var backTop = document.getElementById('backTop');
+  window.addEventListener('scroll', function(){
+    if(window.scrollY > 500){ backTop.classList.add('show'); }
+    else{ backTop.classList.remove('show'); }
+  }, {passive:true});
+  backTop.addEventListener('click', function(){
+    window.scrollTo({top:0, behavior:'smooth'});
+  });
+
+  /* 页面内分享入口：点击页脚“投稿与合作”时给出提示 */
+  document.querySelectorAll('footer a[href="#subscribe"]').forEach(function(a){
+    a.addEventListener('click', function(){
+      setTimeout(function(){ openModal('复制页面链接，邀请朋友一起看本期城市探花路线。'); }, 350);
+    });
+  });
+})();
+</script>
+</body>
+</html>
