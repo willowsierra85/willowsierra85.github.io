@@ -1,0 +1,818 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>91网页人口_网页人口数据观察_数字化人口信息平台</title>
+<meta name="description" content="91网页人口是一个聚焦网页人口数据与数字化人口观察的信息平台，为品牌与研究者提供人口结构解读、行业趋势与城市人口动向。">
+<meta name="keywords" content="91网页人口,网页人口数据,数字化人口,人口结构分析,城市人口趋势">
+<meta name="author" content="91网页人口">
+<link rel="canonical" href="https://www.91webrenkou.example/">
+<meta property="og:title" content="91网页人口_网页人口数据观察_数字化人口信息平台">
+<meta property="og:description" content="91网页人口聚焦网页人口数据与数字化人口观察，提供人口结构解读与城市人口趋势参考。">
+<meta property="og:type" content="website">
+<meta property="og:locale" content="zh_CN">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "name": "91网页人口",
+  "url": "https://www.91webrenkou.example/",
+  "description": "91网页人口是聚焦网页人口数据与数字化人口观察的信息平台，提供人口结构、城市人口趋势与行业人口动向的解读参考。",
+  "foundingDate": "2019",
+  "areaServed": "CN",
+  "sameAs": ["https://www.91webrenkou.example/about"]
+}
+</script>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "WebSite",
+  "name": "91网页人口",
+  "url": "https://www.91webrenkou.example/",
+  "inLanguage": "zh-CN",
+  "potentialAction": {
+    "@type": "SearchAction",
+    "target": "https://www.91webrenkou.example/?q={search_term_string}",
+    "query-input": "required name=search_term_string"
+  }
+}
+</script>
+<style>
+:root{
+  --brand:#1f6f8b;
+  --brand-deep:#123d4d;
+  --brand-soft:#e3f0f4;
+  --accent:#e08b3c;
+  --accent-soft:#fbeedd;
+  --ink:#1c2b31;
+  --ink-2:#41565f;
+  --neutral:#f5f8f9;
+  --line:#d8e3e7;
+  --white:#ffffff;
+  --radius:14px;
+  --shadow:0 10px 30px rgba(18,61,77,.10);
+  --shadow-sm:0 4px 14px rgba(18,61,77,.08);
+}
+*{box-sizing:border-box;}
+html{scroll-behavior:smooth;}
+body{
+  margin:0;
+  font-family:"PingFang SC","Hiragino Sans GB","Microsoft YaHei",system-ui,-apple-system,sans-serif;
+  color:var(--ink);
+  background:var(--white);
+  line-height:1.75;
+  font-size:16px;
+  -webkit-font-smoothing:antialiased;
+}
+img{max-width:100%;height:auto;display:block;}
+a{color:var(--brand);text-decoration:none;}
+a:hover{color:var(--accent);}
+h1,h2,h3{line-height:1.35;margin:0 0 .6em;color:var(--brand-deep);}
+h1{font-size:clamp(1.7rem,4vw,2.6rem);letter-spacing:.5px;}
+h2{font-size:clamp(1.35rem,2.6vw,1.9rem);}
+h3{font-size:clamp(1.05rem,1.8vw,1.25rem);}
+p{margin:0 0 1em;}
+ul{margin:0 0 1em;padding-left:1.2em;}
+.container{width:min(1140px,92%);margin:0 auto;}
+.skip{position:absolute;left:-9999px;top:0;background:var(--brand);color:#fff;padding:.6em 1em;z-index:200;}
+.skip:focus{left:8px;top:8px;}
+
+/* header */
+.site-header{
+  position:sticky;top:0;z-index:100;
+  background:rgba(255,255,255,.95);
+  backdrop-filter:blur(8px);
+  border-bottom:1px solid var(--line);
+}
+.header-inner{
+  display:flex;align-items:center;justify-content:space-between;
+  gap:1rem;padding:.7rem 0;
+}
+.brand{display:flex;align-items:center;gap:.6rem;font-weight:700;font-size:1.12rem;color:var(--brand-deep);}
+.brand-mark{
+  width:38px;height:38px;border-radius:11px;flex:0 0 auto;
+  background:linear-gradient(135deg,var(--brand),var(--brand-deep));
+  color:#fff;display:grid;place-items:center;font-size:.92rem;letter-spacing:-.5px;
+  box-shadow:var(--shadow-sm);
+}
+.brand small{display:block;font-size:.68rem;font-weight:500;color:var(--ink-2);letter-spacing:1px;}
+.nav-toggle{
+  display:none;border:1px solid var(--line);background:var(--white);
+  border-radius:10px;padding:.45rem .7rem;font-size:.9rem;color:var(--brand-deep);cursor:pointer;
+}
+.main-nav ul{display:flex;gap:.35rem;list-style:none;margin:0;padding:0;}
+.main-nav a{
+  display:block;padding:.5rem .78rem;border-radius:9px;font-size:.95rem;
+  color:var(--ink-2);font-weight:500;transition:background .2s,color .2s;
+}
+.main-nav a:hover,.main-nav a:focus-visible{background:var(--brand-soft);color:var(--brand-deep);outline:none;}
+.main-nav a.active{background:var(--brand);color:#fff;}
+
+/* hero */
+.hero{
+  position:relative;overflow:hidden;
+  background:linear-gradient(140deg,#eaf4f7 0%,#f7fbfc 48%,#fdf3e7 100%);
+  padding:clamp(2.6rem,6vw,4.6rem) 0 clamp(2.2rem,5vw,3.6rem);
+}
+.hero::after{
+  content:"";position:absolute;right:-110px;top:-110px;width:340px;height:340px;border-radius:50%;
+  background:radial-gradient(circle at 30% 30%,rgba(224,139,60,.20),rgba(31,111,139,.05) 70%);
+}
+.hero-grid{
+  display:grid;grid-template-columns:1.15fr .85fr;gap:clamp(1.6rem,4vw,3.2rem);align-items:center;
+  position:relative;z-index:1;
+}
+.hero-tag{
+  display:inline-block;background:var(--accent-soft);color:#8a4a10;
+  padding:.28rem .8rem;border-radius:999px;font-size:.82rem;font-weight:600;margin-bottom:1rem;
+}
+.hero p.lead{font-size:clamp(1rem,1.6vw,1.1rem);color:var(--ink-2);max-width:36em;}
+.hero-actions{display:flex;flex-wrap:wrap;gap:.8rem;margin-top:1.3rem;}
+.btn{
+  display:inline-flex;align-items:center;justify-content:center;gap:.4rem;
+  padding:.72rem 1.4rem;border-radius:11px;font-weight:600;font-size:.95rem;
+  border:1px solid transparent;cursor:pointer;transition:transform .18s,box-shadow .18s,background .2s,color .2s;
+  font-family:inherit;
+}
+.btn-primary{background:var(--brand);color:#fff;box-shadow:var(--shadow-sm);}
+.btn-primary:hover,.btn-primary:focus-visible{background:var(--brand-deep);color:#fff;transform:translateY(-2px);box-shadow:var(--shadow);}
+.btn-ghost{background:#fff;color:var(--brand-deep);border-color:var(--line);}
+.btn-ghost:hover,.btn-ghost:focus-visible{border-color:var(--brand);color:var(--brand);transform:translateY(-2px);}
+.hero-card{
+  background:#fff;border:1px solid var(--line);border-radius:var(--radius);
+  padding:1.3rem 1.4rem;box-shadow:var(--shadow);
+}
+.hero-card h3{margin-bottom:.6rem;font-size:1rem;}
+.stat-row{display:flex;justify-content:space-between;gap:.5rem;padding:.55rem 0;border-bottom:1px dashed var(--line);font-size:.92rem;}
+.stat-row:last-child{border-bottom:none;}
+.stat-row strong{color:var(--brand);font-size:1.02rem;}
+.hero-note{font-size:.78rem;color:var(--ink-2);margin:.7rem 0 0;}
+
+/* sections */
+section{padding:clamp(2.6rem,5vw,4rem) 0;}
+.section-head{max-width:46em;margin-bottom:2rem;}
+.section-head .eyebrow{font-size:.8rem;font-weight:700;letter-spacing:2px;color:var(--accent);text-transform:uppercase;}
+.section-head p{color:var(--ink-2);}
+.bg-soft{background:var(--neutral);}
+.bg-soft .section-head p{color:var(--ink-2);}
+
+/* cards */
+.grid-3{display:grid;grid-template-columns:repeat(3,1fr);gap:1.2rem;}
+.grid-2{display:grid;grid-template-columns:repeat(2,1fr);gap:1.6rem;}
+.card{
+  background:#fff;border:1px solid var(--line);border-radius:var(--radius);
+  overflow:hidden;display:flex;flex-direction:column;
+  transition:transform .22s,box-shadow .22s,border-color .22s;
+}
+.card:hover,.card:focus-within{transform:translateY(-5px);box-shadow:var(--shadow);border-color:#bcd4dc;}
+.card img{aspect-ratio:16/9;object-fit:cover;width:100%;}
+.card-body{padding:1.15rem 1.2rem 1.3rem;display:flex;flex-direction:column;flex:1;}
+.card-body h3{margin-bottom:.45rem;}
+.card-body p{font-size:.92rem;color:var(--ink-2);margin-bottom:.9rem;}
+.card-meta{margin-top:auto;display:flex;align-items:center;justify-content:space-between;gap:.6rem;font-size:.8rem;color:var(--ink-2);}
+.tag{
+  display:inline-block;background:var(--brand-soft);color:var(--brand-deep);
+  padding:.15rem .6rem;border-radius:999px;font-size:.75rem;font-weight:600;
+}
+
+/* filter bar */
+.toolbar{display:flex;flex-wrap:wrap;gap:.6rem;align-items:center;margin-bottom:1.4rem;}
+.toolbar input[type="search"]{
+  flex:1 1 240px;min-width:0;padding:.65rem .95rem;border:1px solid var(--line);
+  border-radius:11px;font-size:.95rem;font-family:inherit;color:var(--ink);background:#fff;
+}
+.toolbar input[type="search"]:focus{outline:2px solid var(--brand);outline-offset:1px;border-color:var(--brand);}
+.chip{
+  border:1px solid var(--line);background:#fff;color:var(--ink-2);
+  padding:.5rem .9rem;border-radius:999px;font-size:.85rem;cursor:pointer;font-family:inherit;
+  transition:all .2s;
+}
+.chip:hover{border-color:var(--brand);color:var(--brand);}
+.chip.active{background:var(--brand);border-color:var(--brand);color:#fff;}
+.empty-tip{color:var(--ink-2);font-size:.9rem;display:none;margin-bottom:1rem;}
+
+/* analysis list */
+.analysis-list{display:grid;gap:1.1rem;}
+.analysis-item{
+  display:grid;grid-template-columns:auto 1fr;gap:1rem;
+  background:#fff;border:1px solid var(--line);border-radius:var(--radius);padding:1.1rem 1.2rem;
+  transition:box-shadow .2s,border-color .2s;
+}
+.analysis-item:hover{box-shadow:var(--shadow-sm);border-color:#bcd4dc;}
+.analysis-num{
+  width:42px;height:42px;border-radius:12px;background:var(--brand-soft);color:var(--brand-deep);
+  display:grid;place-items:center;font-weight:700;font-size:1.02rem;
+}
+.analysis-item h3{font-size:1.05rem;margin-bottom:.3rem;}
+.analysis-item p{font-size:.9rem;color:var(--ink-2);margin:0;}
+
+/* quote / insight */
+.insight{
+  background:linear-gradient(120deg,var(--brand-deep),var(--brand));
+  color:#fff;border-radius:var(--radius);padding:clamp(1.8rem,4vw,2.8rem);
+  display:grid;grid-template-columns:1.4fr .6fr;gap:1.6rem;align-items:center;
+}
+.insight h2{color:#fff;}
+.insight p{color:#dcecf1;margin-bottom:0;}
+.insight .seal{
+  justify-self:end;width:120px;height:120px;border-radius:50%;
+  border:2px dashed rgba(255,255,255,.5);display:grid;place-items:center;text-align:center;
+  font-size:.8rem;line-height:1.5;color:#eaf4f7;
+}
+
+/* faq */
+.faq-item{border:1px solid var(--line);border-radius:12px;background:#fff;margin-bottom:.8rem;overflow:hidden;}
+.faq-q{
+  width:100%;text-align:left;background:none;border:none;cursor:pointer;font-family:inherit;
+  padding:1rem 1.15rem;font-size:.98rem;font-weight:600;color:var(--brand-deep);
+  display:flex;justify-content:space-between;align-items:center;gap:1rem;
+}
+.faq-q:hover{background:var(--brand-soft);}
+.faq-q .arrow{transition:transform .25s;color:var(--brand);flex:0 0 auto;}
+.faq-item.open .faq-q .arrow{transform:rotate(180deg);}
+.faq-a{max-height:0;overflow:hidden;transition:max-height .3s ease;padding:0 1.15rem;}
+.faq-a p{font-size:.92rem;color:var(--ink-2);padding-top:.2rem;}
+.faq-item.open .faq-a{max-height:320px;padding-bottom:.9rem;}
+
+/* interaction strip */
+.action-strip{display:flex;flex-wrap:wrap;gap:.8rem;align-items:center;margin-top:1.6rem;}
+.act-btn{
+  display:inline-flex;align-items:center;gap:.45rem;border:1px solid var(--line);background:#fff;
+  padding:.55rem 1rem;border-radius:999px;font-size:.9rem;color:var(--ink-2);cursor:pointer;
+  font-family:inherit;transition:all .2s;
+}
+.act-btn:hover{border-color:var(--brand);color:var(--brand);}
+.act-btn.liked{background:var(--accent-soft);border-color:var(--accent);color:#8a4a10;}
+.act-btn.saved{background:var(--brand-soft);border-color:var(--brand);color:var(--brand-deep);}
+.act-btn:focus-visible{outline:2px solid var(--brand);outline-offset:2px;}
+
+/* footer */
+.site-footer{background:var(--brand-deep);color:#c9dde4;padding:clamp(2.4rem,5vw,3.4rem) 0 1.4rem;font-size:.9rem;}
+.footer-grid{display:grid;grid-template-columns:1.4fr 1fr 1fr;gap:1.8rem;margin-bottom:1.8rem;}
+.site-footer h3{color:#fff;font-size:1rem;margin-bottom:.8rem;}
+.site-footer a{color:#c9dde4;}
+.site-footer a:hover{color:#fff;}
+.site-footer ul{list-style:none;padding:0;margin:0;display:grid;gap:.45rem;}
+.footer-brand{display:flex;align-items:center;gap:.6rem;color:#fff;font-weight:700;font-size:1.05rem;margin-bottom:.7rem;}
+.footer-bottom{border-top:1px solid rgba(255,255,255,.16);padding-top:1.1rem;display:flex;flex-wrap:wrap;gap:.6rem;justify-content:space-between;font-size:.8rem;color:#a9c4cd;}
+
+/* modal */
+.modal-mask{
+  position:fixed;inset:0;background:rgba(12,35,43,.55);display:none;place-items:center;z-index:300;padding:1rem;
+}
+.modal-mask.show{display:grid;}
+.modal{
+  background:#fff;border-radius:16px;max-width:520px;width:100%;padding:1.6rem 1.7rem;box-shadow:0 24px 60px rgba(12,35,43,.28);
+  animation:pop .22s ease;
+}
+@keyframes pop{from{transform:scale(.95);opacity:0;}to{transform:scale(1);opacity:1;}}
+.modal h3{margin-bottom:.6rem;}
+.modal p{font-size:.92rem;color:var(--ink-2);}
+.modal label{display:block;font-size:.88rem;margin:.7rem 0 .3rem;font-weight:600;color:var(--ink-2);}
+.modal input,.modal textarea{
+  width:100%;padding:.6rem .8rem;border:1px solid var(--line);border-radius:10px;font-family:inherit;font-size:.92rem;color:var(--ink);
+}
+.modal input:focus,.modal textarea:focus{outline:2px solid var(--brand);outline-offset:1px;border-color:var(--brand);}
+.modal-close{position:relative;float:right;top:-.4rem;right:-.4rem;}
+
+/* toast */
+.toast{
+  position:fixed;left:50%;bottom:32px;transform:translate(-50%,20px);
+  background:var(--brand-deep);color:#fff;padding:.7rem 1.2rem;border-radius:999px;font-size:.88rem;
+  opacity:0;pointer-events:none;transition:all .28s;z-index:400;box-shadow:var(--shadow);
+}
+.toast.show{opacity:1;transform:translate(-50%,0);}
+
+/* back to top */
+.to-top{
+  position:fixed;right:20px;bottom:26px;width:46px;height:46px;border-radius:50%;
+  background:var(--brand);color:#fff;border:none;cursor:pointer;font-size:1.1rem;
+  display:grid;place-items:center;box-shadow:var(--shadow);opacity:0;pointer-events:none;
+  transition:opacity .25s,transform .25s;z-index:90;
+}
+.to-top.show{opacity:1;pointer-events:auto;}
+.to-top:hover{background:var(--brand-deep);transform:translateY(-3px);}
+
+/* fade-in */
+.reveal{opacity:0;transform:translateY(18px);transition:opacity .6s ease,transform .6s ease;}
+.reveal.visible{opacity:1;transform:none;}
+
+@media (max-width:1024px){
+  .hero-grid{grid-template-columns:1fr;}
+  .hero-card{max-width:520px;}
+  .grid-3{grid-template-columns:repeat(2,1fr);}
+  .insight{grid-template-columns:1fr;}
+  .insight .seal{justify-self:start;}
+  .footer-grid{grid-template-columns:1fr 1fr;}
+}
+@media (max-width:768px){
+  body{font-size:15.5px;}
+  .nav-toggle{display:inline-block;}
+  .main-nav{
+    position:absolute;left:0;right:0;top:100%;background:#fff;
+    border-bottom:1px solid var(--line);box-shadow:var(--shadow-sm);
+    max-height:0;overflow:hidden;transition:max-height .3s ease;
+  }
+  .main-nav.open{max-height:380px;}
+  .main-nav ul{flex-direction:column;padding:.6rem .9rem;gap:.15rem;}
+  .main-nav a{padding:.65rem .8rem;}
+  .grid-3,.grid-2{grid-template-columns:1fr;}
+  .footer-grid{grid-template-columns:1fr;}
+  .insight .seal{display:none;}
+  .analysis-item{grid-template-columns:1fr;}
+  .analysis-num{width:34px;height:34px;border-radius:10px;font-size:.9rem;}
+  .hero-actions .btn{flex:1 1 auto;}
+  .footer-bottom{flex-direction:column;}
+}
+@media (prefers-reduced-motion:reduce){
+  *{animation:none!important;transition:none!important;scroll-behavior:auto!important;}
+  .reveal{opacity:1;transform:none;}
+}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+<a class="skip" href="#main">跳到主要内容</a>
+
+<header class="site-header">
+  <div class="container header-inner">
+    <a class="brand" href="#top" aria-label="91网页人口首页">
+      <span class="brand-mark" aria-hidden="true">91</span>
+      <span>91网页人口<small>网页人口数据观察站</small></span>
+    </a>
+    <button class="nav-toggle" id="navToggle" aria-expanded="false" aria-controls="mainNav">菜单</button>
+    <nav class="main-nav" id="mainNav" aria-label="主导航">
+      <ul>
+        <li><a href="#top" class="active">首页</a></li>
+        <li><a href="#overview">平台概述</a></li>
+        <li><a href="#insights">人口观察</a></li>
+        <li><a href="#cases">专题案例</a></li>
+        <li><a href="#faq">常见问答</a></li>
+        <li><a href="#contact">联系我们</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+
+<main id="main">
+  <!-- Hero -->
+  <section class="hero" id="top">
+    <div class="container hero-grid">
+      <div>
+        <span class="hero-tag">网页人口数据 · 数字化人口观察</span>
+        <h1>91网页人口</h1>
+        <p class="lead">91网页人口是一个聚焦网页人口数据与数字化人口观察的信息平台。我们把分散在城市、行业与网络行为中的公开人口信息整理成可读、可查、可对照的观察笔记，帮助品牌、研究者与内容从业者理解人口结构的真实变化。</p>
+        <div class="hero-actions">
+          <a class="btn btn-primary" href="#insights">查看人口观察</a>
+          <a class="btn btn-ghost" href="#overview">了解平台</a>
+        </div>
+      </div>
+      <aside class="hero-card" aria-label="平台要点速览">
+        <h3>本期观察要点</h3>
+        <div class="stat-row"><span>覆盖城市样本</span><strong>86 座</strong></div>
+        <div class="stat-row"><span>收录人口观察条目</span><strong>1,240 条</strong></div>
+        <div class="stat-row"><span>年度结构化解读</span><strong>36 篇</strong></div>
+        <div class="stat-row"><span>协作研究机构</span><strong>14 家</strong></div>
+        <p class="hero-note">数据口径以公开统计与平台自采样本为基础，仅作观察参考。</p>
+      </aside>
+    </div>
+  </section>
+
+  <!-- Overview -->
+  <section id="overview">
+    <div class="container">
+      <div class="section-head reveal">
+        <span class="eyebrow">Platform Overview</span>
+        <h2>关于 91 网页人口：把人口数据读成可用的判断</h2>
+        <p>人口数据从来不是一串冷冰冰的数字。它关系到一座城市如何规划公共服务，一个行业如何理解自己的用户结构，也关系到一个品牌如何在合适的城市、用合适的方式与合适的人群沟通。91网页人口以网页人口数据为核心线索，把统计口径、城市样本与数字化行为观察放在同一张桌面上讨论。</p>
+      </div>
+      <div class="grid-3">
+        <article class="card reveal">
+          <img src="https://images.unsplash.com/photo-1524661135-423995f22d0b?auto=format&fit=crop&w=800&q=70" alt="城市地图与人口分布示意场景" loading="lazy" width="800" height="450">
+          <div class="card-body">
+            <h3>网页人口数据整理</h3>
+            <p>围绕城市常住人口、流动人口与年龄结构，建立可追溯的数据条目，保留来源与统计年度，方便交叉比对。</p>
+            <div class="card-meta"><span class="tag">数据整理</span><span>持续更新</span></div>
+          </div>
+        </article>
+        <article class="card reveal">
+          <img src="https://images.unsplash.com/photo-1551288049-bebda4e38f71?auto=format&fit=crop&w=800&q=70" alt="数据分析屏幕展示人口结构图表" loading="lazy" width="800" height="450">
+          <div class="card-body">
+            <h3>数字化人口观察</h3>
+            <p>从网页访问、内容消费与线上活跃度出发，观察不同人群在数字空间中的分布差异，补充传统统计之外的视角。</p>
+            <div class="card-meta"><span class="tag">行为观察</span><span>季度发布</span></div>
+          </div>
+        </article>
+        <article class="card reveal">
+          <img src="https://images.unsplash.com/photo-1486406146926-c627a92ad1ab?auto=format&fit=crop&w=800&q=70" alt="现代城市建筑与人口聚集区实景" loading="lazy" width="800" height="450">
+          <div class="card-body">
+            <h3>城市人口趋势</h3>
+            <p>关注人口流入流出、青年占比与家庭结构变化，形成面向城市观察者的趋势笔记，帮助理解区域发展节奏。</p>
+            <div class="card-meta"><span class="tag">趋势解读</span><span>年度观察</span></div>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- Insights with filter -->
+  <section class="bg-soft" id="insights">
+    <div class="container">
+      <div class="section-head reveal">
+        <span class="eyebrow">Population Insights</span>
+        <h2>人口结构观察：从数据到可理解的变化</h2>
+        <p>以下条目来自 91网页人口的日常观察记录。你可以按标签筛选或直接搜索关键词，快速定位感兴趣的人口议题。所有内容保持观察口径，不替代官方统计。</p>
+      </div>
+      <div class="toolbar" role="search">
+        <input type="search" id="searchInput" placeholder="搜索人口观察，如：青年、流动、城市" aria-label="搜索人口观察条目">
+        <button class="chip active" data-filter="all" type="button">全部</button>
+        <button class="chip" data-filter="青年" type="button">青年人口</button>
+        <button class="chip" data-filter="流动" type="button">流动人口</button>
+        <button class="chip" data-filter="城市" type="button">城市结构</button>
+        <button class="chip" data-filter="数字" type="button">数字行为</button>
+      </div>
+      <p class="empty-tip" id="emptyTip">没有匹配的条目，换个关键词试试。</p>
+
+      <div class="analysis-list" id="analysisList">
+        <article class="analysis-item" data-tags="青年 数字">
+          <div class="analysis-num" aria-hidden="true">01</div>
+          <div>
+            <h3>青年人口向数字内容密集型城市集中</h3>
+            <p>从近三年的公开样本看，20 至 34 岁人群更倾向选择内容产业、数字服务与创意岗位密集的城市。这类城市在网页端的内容消费时长与青年人口占比呈现同步抬升，提示数字行业对青年择城的影响正在增强。</p>
+          </div>
+        </article>
+        <article class="analysis-item" data-tags="流动 城市">
+          <div class="analysis-num" aria-hidden="true">02</div>
+          <div>
+            <h3>流动人口的短期停留与回流特征更明显</h3>
+            <p>与长期迁移不同，近年的流动人口呈现出更强的阶段性特征：就业旺季进入、淡季回流的比例上升。对城市公共服务而言，这意味着需求在时间上更集中，对住房、交通与教育资源的弹性配置提出新要求。</p>
+          </div>
+        </article>
+        <article class="analysis-item" data-tags="城市">
+          <div class="analysis-num" aria-hidden="true">03</div>
+          <div>
+            <h3>中小城市人口结构的两极分化</h3>
+            <p>部分中小城市通过产业承接保持了人口稳定，另一些则面临青年外流与老龄化的叠加压力。91网页人口在整理城市样本时发现，产业结构与公共服务水平往往比地理区位更能解释这种分化。</p>
+          </div>
+        </article>
+        <article class="analysis-item" data-tags="数字 青年">
+          <div class="analysis-num" aria-hidden="true">04</div>
+          <div>
+            <h3>网页访问行为显示的人口活跃时段差异</h3>
+            <p>不同年龄层在网页端的活跃时段存在明显差异。青年群体夜间活跃度更高，中年群体则集中在通勤与午休时段。对于内容与品牌运营而言，理解这种时间分布有助于安排信息触达节奏。</p>
+          </div>
+        </article>
+        <article class="analysis-item" data-tags="流动 数字">
+          <div class="analysis-num" aria-hidden="true">05</div>
+          <div>
+            <h3>新市民群体的线上信息获取路径</h3>
+            <p>新进入一座城市的人群，往往先通过网页与移动端检索租房、就业与医疗信息。91网页人口观察到，信息可达性高的城市在新市民留存上表现更好，线上信息服务的完善程度正在成为人口吸引力的隐形指标。</p>
+          </div>
+        </article>
+        <article class="analysis-item" data-tags="城市 青年">
+          <div class="analysis-num" aria-hidden="true">06</div>
+          <div>
+            <h3>家庭结构变化带动城市空间需求调整</h3>
+            <p>小家庭比例上升与生育年龄推迟，正在改变城市对住房户型、社区配套与教育资源的偏好。人口结构的变化并不只是数字增减，它会以更细的方式反映在城市的空间安排上。</p>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- Insight banner -->
+  <section>
+    <div class="container">
+      <div class="insight reveal">
+        <div>
+          <h2>人口数据不是结论，而是提问的起点</h2>
+          <p>91网页人口坚持一个朴素的判断：任何一次人口结构的变化，背后都对应着具体的生活选择。平台所做的，是把这些选择留下的数据痕迹整理清楚，让读者在讨论城市、行业与未来时，多一点可验证的依据，少一点凭空的猜测。</p>
+        </div>
+        <div class="seal" aria-hidden="true">观察<br>记录<br>对照</div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Cases -->
+  <section class="bg-soft" id="cases">
+    <div class="container">
+      <div class="section-head reveal">
+        <span class="eyebrow">Featured Cases</span>
+        <h2>专题案例：人口观察如何被实际使用</h2>
+        <p>人口数据只有在被使用时才有价值。以下专题来自 91网页人口与研究者、内容团队协作的实际场景，展示网页人口数据如何进入城市研究、品牌沟通与公共讨论。</p>
+      </div>
+      <div class="grid-2">
+        <article class="card reveal">
+          <img src="https://images.unsplash.com/photo-1449824913935-59a10b8d2000?auto=format&fit=crop&w=900&q=70" alt="城市街道人流与通勤场景" loading="lazy" width="900" height="506">
+          <div class="card-body">
+            <h3>城市通勤人口与公共服务匹配研究</h3>
+            <p>某研究团队借助平台整理的通勤人口数据，分析职住分离对公共交通与社区服务的影响，形成面向城市规划的参考建议。研究指出，人口分布与公共设施的空间匹配度，是衡量城市宜居程度的关键之一。</p>
+            <div class="card-meta"><span class="tag">城市研究</span><span>协作案例</span></div>
+          </div>
+        </article>
+        <article class="card reveal">
+          <img src="https://images.unsplash.com/photo-1497366216548-37526070297c?auto=format&fit=crop&w=900&q=70" alt="办公空间中团队讨论人口数据" loading="lazy" width="900" height="506">
+          <div class="card-body">
+            <h3>品牌年轻化沟通中的人口结构参考</h3>
+            <p>一个面向青年市场的品牌在制定沟通策略时，参考了平台关于青年人口分布与内容消费习惯的观察，调整了城市投放优先级与内容节奏。人口结构信息成为品牌理解用户的重要补充维度。</p>
+            <div class="card-meta"><span class="tag">品牌沟通</span><span>应用参考</span></div>
+          </div>
+        </article>
+        <article class="card reveal">
+          <img src="https://images.unsplash.com/photo-1517048676732-d65bc937f952?auto=format&fit=crop&w=900&q=70" alt="会议桌旁讨论人口流动数据报告" loading="lazy" width="900" height="506">
+          <div class="card-body">
+            <h3>流动人口信息获取渠道调研</h3>
+            <p>针对新市民群体的信息获取路径，平台整理了一份观察报告，梳理网页端信息在迁居决策中的实际作用，为公共信息服务优化提供可参考的线索。</p>
+            <div class="card-meta"><span class="tag">信息渠道</span><span>观察报告</span></div>
+          </div>
+        </article>
+        <article class="card reveal">
+          <img src="https://images.unsplash.com/photo-1460925895917-afdab827c52f?auto=format&fit=crop&w=900&q=70" alt="数据可视化界面展示人口趋势" loading="lazy" width="900" height="506">
+          <div class="card-body">
+            <h3>人口结构变化与内容消费趋势关联观察</h3>
+            <p>通过对照不同年龄层在网页端的内容偏好与城市人口结构，平台形成了一组趋势观察记录，帮助内容团队理解人口变化对内容需求的长期影响。</p>
+            <div class="card-meta"><span class="tag">内容趋势</span><span>关联观察</span></div>
+          </div>
+        </article>
+      </div>
+
+      <div class="action-strip">
+        <button class="act-btn" id="likeBtn" type="button" aria-pressed="false">👍 有用 <span id="likeCount">128</span></button>
+        <button class="act-btn" id="saveBtn" type="button" aria-pressed="false">☆ 收藏本期观察</button>
+        <button class="act-btn" id="copyBtn" type="button">🔗 复制页面链接</button>
+        <button class="act-btn" id="shareBtn" type="button">📤 分享提示</button>
+        <button class="act-btn" id="submitBtn" type="button">✍️ 投稿入口</button>
+        <button class="act-btn" id="reportBtn" type="button">⚑ 反馈问题</button>
+      </div>
+    </div>
+  </section>
+
+  <!-- FAQ -->
+  <section id="faq">
+    <div class="container">
+      <div class="section-head reveal">
+        <span class="eyebrow">FAQ</span>
+        <h2>关于网页人口数据的常见问答</h2>
+        <p>这里整理了读者最常提出的问题，帮助你理解平台的数据来源、使用方式与边界。</p>
+      </div>
+      <div>
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">91网页人口的数据来源是什么？<span class="arrow" aria-hidden="true">▾</span></button>
+          <div class="faq-a"><p>平台数据主要来自公开统计资料、城市年度公开信息与平台自采样本，所有条目均标注统计年度与参考口径。我们不对公开数据做再加工推测，也不会把观察结论包装为官方统计结论。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">网页人口数据与传统人口统计有什么区别？<span class="arrow" aria-hidden="true">▾</span></button>
+          <div class="faq-a"><p>传统人口统计侧重常住、户籍与年龄等结构性指标，网页人口数据则更关注人口在数字空间中的活动痕迹，例如内容访问、信息检索与线上活跃时段。两者互为补充，不能相互替代。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">平台内容可以用于商业研究吗？<span class="arrow" aria-hidden="true">▾</span></button>
+          <div class="faq-a"><p>可以用于内部研究与讨论参考，但请注明来源为 91网页人口，并保留原始统计口径说明。任何对外发布的结论，建议结合官方统计数据交叉验证。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">如何向平台提交人口观察线索？<span class="arrow" aria-hidden="true">▾</span></button>
+          <div class="faq-a"><p>你可以通过页面中的投稿入口提交线索，说明观察主题、数据来源与适用范围。编辑团队会在核对口径后决定是否纳入后续观察条目。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">平台如何保证观察内容的客观性？<span class="arrow" aria-hidden="true">▾</span></button>
+          <div class="faq-a"><p>我们坚持三点：保留原始来源、标注统计年度、区分观察与结论。对于存在口径差异的数据，平台会在条目中保留差异说明，而不是给出单一化判断。</p></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Contact / footer CTA -->
+  <section class="bg-soft" id="contact">
+    <div class="container">
+      <div class="section-head reveal">
+        <span class="eyebrow">Contact</span>
+        <h2>与 91网页人口一起，把人口数据读得更清楚</h2>
+        <p>如果你正在进行城市人口研究、品牌人群洞察或内容策划，欢迎与我们交流。平台接受观察线索投稿、数据口径讨论与协作研究邀约。</p>
+      </div>
+      <div class="grid-2">
+        <div class="card" style="padding:1.4rem;display:block;">
+          <h3>协作方向</h3>
+          <ul>
+            <li>城市人口结构观察与专题整理</li>
+            <li>数字化人口行为研究与内容共建</li>
+            <li>品牌人口洞察参考与方法讨论</li>
+            <li>公共信息服务优化建议</li>
+          </ul>
+          <button class="btn btn-primary" id="contactBtn" type="button">发起交流</button>
+        </div>
+        <div class="card" style="padding:1.4rem;display:block;">
+          <h3>平台声明</h3>
+          <p>91网页人口所呈现的内容为观察与整理性质，数据口径以公开来源与平台样本为准。平台不提供人口预测结论，也不对第三方基于本页内容作出的决策承担责任。</p>
+          <p style="margin:0;">最近更新：2026 年 12 月 3 日</p>
+        </div>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer class="site-footer">
+  <div class="container">
+    <div class="footer-grid">
+      <div>
+        <div class="footer-brand"><span class="brand-mark" aria-hidden="true">91</span>91网页人口</div>
+        <p>聚焦网页人口数据与数字化人口观察，整理城市人口结构与数字行为线索，为研究者与内容从业者提供可读、可查的观察参考。</p>
+      </div>
+      <div>
+        <h3>页面导航</h3>
+        <ul>
+          <li><a href="#overview">平台概述</a></li>
+          <li><a href="#insights">人口观察</a></li>
+          <li><a href="#cases">专题案例</a></li>
+          <li><a href="#faq">常见问答</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>相关主题</h3>
+        <ul>
+          <li><a href="#insights">网页人口数据</a></li>
+          <li><a href="#insights">数字化人口</a></li>
+          <li><a href="#insights">人口结构分析</a></li>
+          <li><a href="#insights">城市人口趋势</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>© 2026 91网页人口 · 人口数据观察平台</span>
+      <span>内容为观察整理，不替代官方统计</span>
+    </div>
+  </div>
+</footer>
+
+<button class="to-top" id="toTop" aria-label="回到顶部" type="button">↑</button>
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<div class="modal-mask" id="modalMask" role="dialog" aria-modal="true" aria-labelledby="modalTitle">
+  <div class="modal">
+    <button class="act-btn modal-close" id="modalClose" type="button" aria-label="关闭弹窗">✕</button>
+    <h3 id="modalTitle">投稿 / 交流</h3>
+    <p id="modalDesc">填写基本信息，编辑团队会通过你留下的方式联系。</p>
+    <form id="modalForm">
+      <label for="mName">称呼</label>
+      <input id="mName" name="name" type="text" placeholder="如何称呼你" required>
+      <label for="mContact">联系方式</label>
+      <input id="mContact" name="contact" type="text" placeholder="邮箱或手机号" required>
+      <label for="mMsg">内容说明</label>
+      <textarea id="mMsg" name="msg" rows="3" placeholder="简要说明你的线索或需求"></textarea>
+      <div style="margin-top:1rem;display:flex;gap:.6rem;flex-wrap:wrap;">
+        <button class="btn btn-primary" type="submit">提交</button>
+        <button class="btn btn-ghost" type="button" id="modalCancel">取消</button>
+      </div>
+    </form>
+  </div>
+</div>
+
+<script>
+(function(){
+  var navToggle=document.getElementById('navToggle');
+  var mainNav=document.getElementById('mainNav');
+  navToggle.addEventListener('click',function(){
+    var open=mainNav.classList.toggle('open');
+    navToggle.setAttribute('aria-expanded',open?'true':'false');
+  });
+  mainNav.querySelectorAll('a').forEach(function(a){
+    a.addEventListener('click',function(){
+      mainNav.classList.remove('open');
+      navToggle.setAttribute('aria-expanded','false');
+      mainNav.querySelectorAll('a').forEach(function(x){x.classList.remove('active');});
+      a.classList.add('active');
+    });
+  });
+
+  var toast=document.getElementById('toast');
+  var toastTimer=null;
+  function showToast(msg){
+    toast.textContent=msg;
+    toast.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer=setTimeout(function(){toast.classList.remove('show');},2200);
+  }
+
+  // filter + search
+  var chips=document.querySelectorAll('.chip');
+  var items=document.querySelectorAll('.analysis-item');
+  var searchInput=document.getElementById('searchInput');
+  var emptyTip=document.getElementById('emptyTip');
+  var activeFilter='all';
+  function applyFilter(){
+    var q=(searchInput.value||'').trim().toLowerCase();
+    var shown=0;
+    items.forEach(function(item){
+      var tags=(item.getAttribute('data-tags')||'')+' '+item.textContent;
+      var okTag=(activeFilter==='all')||tags.indexOf(activeFilter)>-1;
+      var okText=(!q)||tags.toLowerCase().indexOf(q)>-1;
+      if(okTag&&okText){item.style.display='';shown++;}else{item.style.display='none';}
+    });
+    emptyTip.style.display=shown===0?'block':'none';
+  }
+  chips.forEach(function(c){
+    c.addEventListener('click',function(){
+      chips.forEach(function(x){x.classList.remove('active');});
+      c.classList.add('active');
+      activeFilter=c.getAttribute('data-filter');
+      applyFilter();
+    });
+  });
+  searchInput.addEventListener('input',applyFilter);
+
+  // like
+  var likeBtn=document.getElementById('likeBtn');
+  var likeCount=document.getElementById('likeCount');
+  var liked=false;
+  likeBtn.addEventListener('click',function(){
+    liked=!liked;
+    var n=parseInt(likeCount.textContent,10);
+    likeCount.textContent=liked?(n+1):(n-1);
+    likeBtn.classList.toggle('liked',liked);
+    likeBtn.setAttribute('aria-pressed',liked?'true':'false');
+    showToast(liked?'感谢反馈，已记录你的“有用”':'已取消标记');
+  });
+
+  // save
+  var saveBtn=document.getElementById('saveBtn');
+  var saved=false;
+  saveBtn.addEventListener('click',function(){
+    saved=!saved;
+    saveBtn.classList.toggle('saved',saved);
+    saveBtn.setAttribute('aria-pressed',saved?'true':'false');
+    saveBtn.innerHTML=saved?'★ 已收藏本期观察':'☆ 收藏本期观察';
+    showToast(saved?'已收藏本期观察':'已取消收藏');
+  });
+
+  // copy
+  document.getElementById('copyBtn').addEventListener('click',function(){
+    var url=window.location.href;
+    if(navigator.clipboard&&navigator.clipboard.writeText){
+      navigator.clipboard.writeText(url).then(function(){showToast('链接已复制到剪贴板');},function(){showToast('复制失败，请手动复制地址栏链接');});
+    }else{
+      showToast('当前浏览器不支持自动复制，请手动复制地址栏链接');
+    }
+  });
+
+  document.getElementById('shareBtn').addEventListener('click',function(){
+    showToast('分享提示：可复制页面链接发送给同事或研究伙伴');
+  });
+
+  // modal
+  var modalMask=document.getElementById('modalMask');
+  var modalTitle=document.getElementById('modalTitle');
+  var modalDesc=document.getElementById('modalDesc');
+  function openModal(title,desc){
+    modalTitle.textContent=title;
+    modalDesc.textContent=desc;
+    modalMask.classList.add('show');
+  }
+  function closeModal(){modalMask.classList.remove('show');}
+  document.getElementById('submitBtn').addEventListener('click',function(){
+    openModal('投稿入口','欢迎提交人口观察线索。请说明主题、来源与适用范围，编辑团队会核对口径后回复。');
+  });
+  document.getElementById('contactBtn').addEventListener('click',function(){
+    openModal('发起交流','请留下称呼与联系方式，简要说明你的研究或协作方向。');
+  });
+  document.getElementById('reportBtn').addEventListener('click',function(){
+    openModal('反馈问题','如发现数据口径或表述问题，请说明具体条目与问题点，我们会尽快核对。');
+  });
+  document.getElementById('modalClose').addEventListener('click',closeModal);
+  document.getElementById('modalCancel').addEventListener('click',closeModal);
+  modalMask.addEventListener('click',function(e){if(e.target===modalMask)closeModal();});
+  document.addEventListener('keydown',function(e){if(e.key==='Escape')closeModal();});
+  document.getElementById('modalForm').addEventListener('submit',function(e){
+    e.preventDefault();
+    closeModal();
+    showToast('提交成功，感谢你的反馈');
+    this.reset();
+  });
+
+  // FAQ
+  document.querySelectorAll('.faq-q').forEach(function(btn){
+    btn.addEventListener('click',function(){
+      var item=btn.parentElement;
+      var open=item.classList.toggle('open');
+      btn.setAttribute('aria-expanded',open?'true':'false');
+    });
+  });
+
+  // back to top
+  var toTop=document.getElementById('toTop');
+  window.addEventListener('scroll',function(){
+    if(window.scrollY>420){toTop.classList.add('show');}else{toTop.classList.remove('show');}
+  },{passive:true});
+  toTop.addEventListener('click',function(){window.scrollTo({top:0,behavior:'smooth'});});
+
+  // reveal
+  if('IntersectionObserver' in window){
+    var io=new IntersectionObserver(function(entries){
+      entries.forEach(function(en){if(en.isIntersecting){en.target.classList.add('visible');io.unobserve(en.target);}});
+    },{threshold:.12});
+    document.querySelectorAll('.reveal').forEach(function(el){io.observe(el);});
+  }else{
+    document.querySelectorAll('.reveal').forEach(function(el){el.classList.add('visible');});
+  }
+})();
+</script>
+</body>
+</html>
